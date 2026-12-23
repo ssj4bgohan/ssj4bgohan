@@ -1,34 +1,46 @@
-<div align="center">
+# Gohan
 
-# Hey, I'm Gohan 👋
+Developer from Brazil building web apps, desktop apps, Discord bots and tools for Roblox creators.
 
-### Developer interested in Roblox Studio and creative tools
+I ship complete products on my own — website, app, backend, payments, licensing, updates and support — and I iterate fast based on real user feedback.
 
-I build software projects and explore ways to make creative tools more useful.
-My goal is to create practical tools that help Roblox creators build,
-understand, and improve their games.
+## Featured work
 
-[![GitHub](https://img.shields.io/badge/GitHub-ssj4bgohan-181717?style=flat&logo=github)](https://github.com/ssj4bgohan)
+### [Starblox AI](https://starblox.pages.dev)
+An AI assistant for Roblox Studio. Website for plans and account management, Windows app built with Tauri (Rust), Discord login, credit-based usage, Pix subscription payments, automatic updates and a Discord bot for support and tickets.
+[Downloads](https://github.com/ssj4bgohan/Star-releases/releases)
 
-</div>
+### [SecretHub AI](https://github.com/ssj4bgohan/SecretHub-AI)
+A desktop AI app for developers, built with Electron. Integrates with Roblox Studio and Blender through MCP, with Discord login, license keys, usage limits and an admin panel. Sold as a monthly subscription with paying users.
 
-## What I'm focused on
+### [Idora — Roblox ID Finder](https://roblox-id-finder.pages.dev)
+A TypeScript web app to look up Roblox user IDs and public profile details.
+[Repository](https://github.com/ssj4bgohan/roblox-id-finder)
 
-- Building useful tools for Roblox creators
-- Learning and building with Luau, Python, and TypeScript
-- Turning small ideas into practical projects
+### [SpikerWeb](https://spikerweb.pages.dev)
+An AI web app with Discord-only login, built and deployed on Cloudflare Pages.
 
-## Featured projects
+### AureonAI
+A desktop AI app built with Electron, with Discord login and local voice transcription.
 
-| Project | What it is |
-| --- | --- |
-| [Idora — Roblox ID Finder](https://github.com/ssj4bgohan/roblox-id-finder) | A TypeScript app for looking up Roblox user IDs and public profile details. |
-| [Star Releases](https://github.com/ssj4bgohan/Star-releases) | Public downloads and update releases for Star. |
+### Roblox game development
+Developer on Roblox projects, including gameplay systems, GUI interfaces, R15 animations and a passport/border system for a roleplay game.
 
-## A little more
+### Client websites
+Websites built in TypeScript for local businesses, including real estate, a restaurant and a studio.
 
-- **Currently learning:** Luau and Roblox Studio workflows
-- **Languages I've used in public projects:** Python and TypeScript
-- **Open to:** Learning, collaboration, and useful feedback
+## Stack
 
-Feel free to explore my repositories or reach out through GitHub.
+- **Languages:** TypeScript, JavaScript, Python, Luau, Rust
+- **Apps:** Tauri, Electron, Node.js
+- **Web:** Cloudflare Pages, REST APIs, Postgres (Neon), Render
+- **Integrations:** Discord OAuth and bots, Pix payments, MCP, GitHub Actions releases
+
+## What I do well
+
+- Turning an idea into a working, shipped product end to end
+- Building and improving websites and product interfaces
+- Roblox Studio tooling and creator-focused features
+- Fixing issues quickly from real user reports
+
+Open to joining a development team and contributing to products for creators.
